@@ -18,3 +18,8 @@ Notes
 
 - The animation is simple and uses Tkinter canvas drawing and after() loops.
 - Resize the `WIDTH` and `HEIGHT` constants in `diwali_greeting.py` if you want a different window size.
+
+Web version
+
+- A browser-friendly version is included: open `index.html` in your browser to see the rangoli and fireworks animation implemented in HTML/CSS/JavaScript.
+

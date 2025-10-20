@@ -1,0 +1,3 @@
+html,body{height:100%;margin:0;background:#000;overflow:hidden;font-family:system-ui,Segoe UI,Roboto,-apple-system,"Helvetica Neue",Arial}
+#scene{position:fixed;left:0;top:0;width:100%;height:100%;display:block}
+.center-text{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font-weight:900;font-size:48px;text-align:center;text-shadow:0 6px 18px rgba(255,180,0,0.18),0 2px 6px rgba(0,0,0,0.6);pointer-events:none}
