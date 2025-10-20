@@ -23,3 +23,21 @@ Web version
 
 - A browser-friendly version is included: open `index.html` in your browser to see the rangoli and fireworks animation implemented in HTML/CSS/JavaScript.
 
+Flask server
+
+You can serve the web version using Flask (this repo includes a minimal `app.py`):
+
+1. Create a virtual environment and install dependencies:
+
+```powershell
+python -m venv .venv ; .\.venv\Scripts\Activate.ps1 ; pip install -r requirements.txt
+```
+
+2. Run the Flask app:
+
+```powershell
+python app.py
+```
+
+Then open http://127.0.0.1:5000 in your browser.
+
